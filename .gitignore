@@ -1,0 +1,60 @@
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.lai
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Backup files
+*~
+*.swp
+*.swo
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Build folders
+/build/
+/bin/
+/Debug/
+/Release/
+
+# VS Code settings
+.vscode/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# MinGW/GCC specific
+*.exe.stackdump
+
+# MacOS
+.DS_Store
+
+# Windows thumbnails
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Ignore generated executables in repo root
+/server.exe
+/client.exe
+
+# Keep the Makefile and build scripts
+!Makefile
+!build.bat
+!clean.bat
